@@ -2,6 +2,6 @@ Grupos de mercenarios contratados por el Consejo de Oportunidades para mantener 
 
 ####Lista de Cuerpos de Vigilancia (CdVs)
 * Guardia del Ocaso (Telos, Iron Hide)
-* Orden de la Llama (Parea, Sanctus)
+* [Orden de la Llama] (https://github.com/Jsevillamol/Brave-New-World/wiki/Orden-de-la-Llama) (Parea, Sanctus)
 * Mekanicos (Tena)
 * Montaraces (Umbra)
