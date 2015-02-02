@@ -6,8 +6,8 @@ Aquí podéis añadir los elementos que elaboréis para Teluria.
 >Augur
 
 ##Organizaciones
->Consejo de oportunidades  
->Orden de la llama
+>Consejo de Oportunidades  
+>Orden de la Llama
 
 ##Personajes
 >Tanner Willman  
