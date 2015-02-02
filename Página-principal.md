@@ -2,7 +2,7 @@
 Aquí podéis añadir los elementos que elaboréis para Teluria.
 
 ##Países
->Teluria  
+>[Teluria] (https://github.com/Jsevillamol/Brave-New-World/wiki/Teluria)  
 >Augur
 
 ##Organizaciones
