@@ -8,6 +8,7 @@ Tras la aprobación del acta Willman sobre CdVs, que otorgaba mucha más indepen
 #####Primera generación
 * Guardia del Ocaso (Telos, Iron Hide)
 * [Orden de la Llama] (https://github.com/Jsevillamol/Brave-New-World/wiki/Orden-de-la-Llama) (Sanctus)
+
 #####Segunda generación
 * [Orden de la Llama] (https://github.com/Jsevillamol/Brave-New-World/wiki/Orden-de-la-Llama) (Parea)
 * Mekánicos (Tena)
