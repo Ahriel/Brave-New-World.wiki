@@ -5,6 +5,6 @@ La zona costera norte, donde se encuentra la capital, Telos, es predominantement
 Frontera con:
 Augur (este)
 
-Capital: Telos
+Capital: Telos (https://a.tiles.mapbox.com/v4/jsevillamol.i93m7klp/page.html?access_token=pk.eyJ1IjoianNldmlsbGFtb2wiLCJhIjoiSm1WUHlHdyJ9.EM6-CuJF4jRisGjpiaxa5A#7/73.524/86.968)
 
 Gobierno: [Consejo de Oportunidades] (https://github.com/Jsevillamol/Brave-New-World/wiki/Consejo-de-oportunidades)
