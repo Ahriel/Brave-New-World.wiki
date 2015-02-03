@@ -1,3 +1,7 @@
+País imperialista que ha canalizado una revolución tecnológica sin precedentes en el mundo, aunando la magia y la ciencia. Su economía ha florecido junto con su ambición. Habitado casi exclusivamente por humanos, aunque otras especies viven en aldeas incomunicadas en la zona sur.
+
+La zona costera norte, donde se encuentra la capital, Telos, es predominantemente industrial.
+
 Frontera con:
 Augur (este)
 
