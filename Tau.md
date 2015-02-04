@@ -1,0 +1,1 @@
+Nombre de la hipotética partícula que hace funcionar la magia. Se supone que se generan en entornos de alta energía y al desintegrarse pueden formar diversas partículas virtuales que afectan de varios modos a los objetos circundantes. La manipulación cuidadosa de estos efectos es lo que conocemos como magia.
