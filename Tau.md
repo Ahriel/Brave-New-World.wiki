@@ -3,6 +3,6 @@ Nombre de la hipotética partícula que hace funcionar la magia. Se supone que s
 ##Principios
 En estado bruto, las tau se agrupan en el medio formando moléculas conocidas cómo *principios*. Los *principios* se forman mediante un mecanismo conocido como *hronir*, en que las partículas copian las estructuras moleculares de las entidades que los rodean. En ciertas ocasiones, el *hronir* produce *principios* exóticos, parecidos pero no enteramente iguales a las moléculas estables comunes. De esto *principios* obtiene la alquimia sus efectos más espectaculares.
 
-Mediante la infusión, los *principios* se convierten en un molde, y es utilizan los taumios sintéticos para producir réplicas de las moléculas cuya forma han cobrado.
+Mediante la infusión, los *principios* se convierten en un molde, y comienzan a convertir los taumios sintéticos acumulados en los [ganglios táumicos] (https://github.com/Jsevillamol/Brave-New-World/wiki/Ganglios-t%C3%A1umicos) para producir réplicas de las moléculas cuya forma han cobrado.
 
 Los avances en el campo del *hronir* tienen sus inicios en el trabajo de R. Wallach, archimago en alquimia por la [Universidad] (https://github.com/Jsevillamol/Brave-New-World/wiki/Universidad). Mientras trabajaba en la fábrica alquímica ACME (Alquimia Cotidiana del Municipio de Elastar), Wallach observo tras un accidente que al mezclar la sangre humana con pociones con el *principio* fisiológico estimulante de fuerza, el brebaje se saturaba con adrenalina.
