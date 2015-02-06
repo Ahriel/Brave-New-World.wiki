@@ -3,6 +3,8 @@ Nombre de la hipotética partícula que hace funcionar la magia. Se supone que s
 ##Clases de partículas tau
 Las partículas tau pueden presentarte en forma bruta o sintética. Las partículas brutas ocupan de manera natural el espacio del planeta. Su origen exacto es incierto, aunque dos teorías predominan: B. Copérnico y H. Galileo defienden que son una radiación proveniente de la estrella del sistema; Z. Ptolomeo sostiene la existencia de un gigantesco [condensador unobtánico] (https://github.com/Jsevillamol/Brave-New-World/wiki/Unobtanio) en el centro del planeta, cargado por un evento cósmico.
 
+Una tercera teoría, menos popular debido a su aparente complejidad, afirma que las tau tienen su origen en un evento en el futuro, y que se propagan hacia atrás en el tiempo. Por ridículo que suene, la teoría explica el aumento constante de las taus bruta ambiental, e incluso el desarrollo natural de las artes mágicas (en términos de energía necesaria, la alquimia es la más simple de las magias; mientras que los glifos requieren grandes infusiones para funcionar correctamente).
+
 Las partículas brutas son captadas por los seres vivos y sintetizadas para formar taumios, utilizables en las artes arcanas.
 
 ##Principios
