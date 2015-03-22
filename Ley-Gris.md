@@ -3,4 +3,4 @@ En el Despertar los magos descubrieron que los mejores vínculos simpáticos se 
 
 La comunidad se horrorizó por los continuos infanticidios, fatricidios, feticidios, patricidios y exhumaciones. Y los autores eran cada vez más invulnerables debido al poder que conseguían con cada uno de sus actos, pero los dioses escucharon los ruegos de los hombres y se apiadaron de ellos.   
 
-Así surgió la ley Gris, que hacen cumplir inmisericordemente sus misteriosos verdugos. Y desde entonces cuando un mago en sus ansias de poder comete una "ATROCIDAD" aparece más tarde o más temprano su cabeza en una pica y un trozo de tela grís atado a uno se sus dientes.
+Así surgió la ley Gris, que hacen cumplir inmisericordemente sus misteriosos [[verdugos|https://github.com/Jsevillamol/Brave-New-World/wiki/Grises]]. Y desde entonces cuando un mago en sus ansias de poder comete una "ATROCIDAD" aparece más tarde o más temprano su cabeza en una pica y un trozo de tela grís atado a uno se sus dientes.
